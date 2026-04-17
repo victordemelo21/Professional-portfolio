@@ -63,7 +63,6 @@ section[id] {
     backdrop-filter: blur(10px);
     display: flex;
     justify-content: center;
-    
     border-bottom: var(--soft-border);
     box-shadow: 2px 2px 20px #9e9e9e25;
 }
@@ -314,5 +313,29 @@ width: 100%;
     to {
         opacity: 1;
         transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-list {
+        gap: 15px;
+        flex-wrap: wrap;
+        font-size: 14px;
+    }
+    main {
+        padding-top: 100px;
+    }
+    .hero-title {
+        font-size: 26px;    
+    }
+
+    /* Temporary Solution, need to analize grid on 
+    both of the container for the cards and identify cause*/
+    
+    .project-card {
+        width: 80%;
+    }
+    .skills-card {
+        width: 80%;
     }
 }
